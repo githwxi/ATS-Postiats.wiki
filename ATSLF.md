@@ -8,6 +8,8 @@ ATS/LF ([Logical Framework](https://en.wikipedia.org/wiki/Logical_framework)) su
 * theorem - `prop`; it is for classifying a type in ATS that represents a theorem.
 
 Note that proof functions can (and should) be implemented using the  `primplement` keyword, similar to `implement` for dynamic function implementations. More details can be found in the ATS2 Book.
-
+And ilist_prf library [\[2\]][2][\[3\]][3] is good for understanding ATS/LF.
 
 [1]: https://groups.google.com/d/msg/ats-lang-users/enDXT0GaoaM/HKJcjCJSdoYJ)
+[2]: https://github.com/githwxi/ATS-Postiats/blob/master/libats/SATS/ilist_prf.sats
+[3]: https://github.com/githwxi/ATS-Postiats/blob/master/libats/DATS/ilist_prf.dats
