@@ -1,4 +1,14 @@
-ATspkgreloc is a set of tools including 
+ATspkgreloc is a set of tools including both `atspkgreloc_curl` and `atspkgreloc_wget`, which help download files into local directories. Their source code can be found at:
+
+https://github.com/githwxi/ATS-Postiats/tree/master/utils/atspkgreloc/
+
+Though providing similar functionalities, the usages of these two tools are a little bit different. In the following text, we shall introduce `atspkgreloc_curl` first then `atspkgreloc_wget`.
+
+##`atspkgreloc_curl`
+When invoking `atspkgreloc_curl`, we can specify the name of a file, whose content is written in JSON and specifies the source of files as well as the local storage.
+
+todo
+
 
 
 Atspkgreloc is meant to be a convenient tool for people to share ATS code [\[1\]][1].
