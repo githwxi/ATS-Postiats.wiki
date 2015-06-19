@@ -1,6 +1,6 @@
 Source: `Google group discussion <https://groups.google.com/forum/#!topic/ats-lang-users/mMcihYwm9dw>`_
 
-In ATS, we can use something like :code:`'(1, 2)` and :code:`@{x=1, y=2}` to create tuples and records. Instead of adding lots of fancy syntax for creating arrays, lists, and whatever coming up in the future, ATS provides a set of function-like constructs to construct them. These primitives are not really functions in ATS, but they can be used like function calls. In this way, we don't need to memorize strange syntax. Some of the constructs are $list, $list_vt, $tuple, $tuple_vt, $raise.
+In ATS, we can use something like :code:`'(1, 2)` and :code:`@{x=1, y=2}` to create tuples and records. Instead of adding lots of fancy syntax for creating arrays, lists, and whatever coming up in the future, ATS provides a set of function-like constructs to construct them. These primitives are not really functions in ATS, but they can be used like function calls. In this way, we don't need to memorize strange syntax. Some of the constructs are $list, $list_vt, $tuple, $tuple_vt, and $raise.
 
 
 Code example for List0 int and list0 int
