@@ -10,8 +10,8 @@ Source: [Google group discussion](https://groups.google.com/forum/#!topic/ats-la
 
 .. code-block:: text
 
-    val xs = $arrpsz{int} (2, 9, 8, 4, 5, 3, 1, 7, 6, 0): arrpsz(int, 10) (* end of [val] *)
-    val xs = array0 (xs): array0 int
+  val xs = $arrpsz{int} (2, 9, 8, 4, 5, 3, 1, 7, 6, 0): arrpsz(int, 10) (* end of [val] *)
+  val xs = array0 (xs): array0 int
 
 This is a paragraph that contains `a link`_.
 
