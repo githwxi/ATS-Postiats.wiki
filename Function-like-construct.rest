@@ -1,12 +1,16 @@
-Source: [Google group discussion](https://groups.google.com/forum/#!topic/ats-lang-users/mMcihYwm9dw)
+Source: `Google group discussion <https://groups.google.com/forum/#!topic/ats-lang-users/mMcihYwm9dw>`_
 
-## Code example for List0 int and list0 int
+Code example for List0 int and list0 int
+===============================================
 
-    val xs = ($list {int} (0, 2, 3)): List0 int
-    val xs = (g0ofg1 xs): list0 int
+.. code-block:: text
+
+  val xs = ($list {int} (0, 2, 3)): List0 int
+  val xs = (g0ofg1 xs): list0 int
 
 
-## Code example for a
+Code example for arrpsz (int, 10) and array0 int
+===============================================
 
 .. code-block:: text
 
