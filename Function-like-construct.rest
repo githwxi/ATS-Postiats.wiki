@@ -1,6 +1,6 @@
 Source: `Google group discussion <https://groups.google.com/forum/#!topic/ats-lang-users/mMcihYwm9dw>`_
 
-In ATS, we can use something like :code:`'(1, 2)` and :code:` dd`
+In ATS, we can use something like :code:`'(1, 2)` and :code:`dd`
 $arrpsz is not a function. It is a function-like construct for constructing arrays.
 In ATS, identifiers beginning with the $ symbol often represent constructs that
 are function-like. For example, $list, $list_vt, $tuple, $tuple_vt, $raise, etc.
