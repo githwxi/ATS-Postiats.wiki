@@ -1,0 +1,16 @@
+Source: [Google group discussion](https://groups.google.com/forum/#!topic/ats-lang-users/mMcihYwm9dw)
+
+## Code example for List0 int and list0 int
+
+    val xs = ($list {int} (0, 2, 3)): List0 int
+    val xs = (g0ofg1 xs): list0 int
+
+
+## Code example for a
+
+    val xs = $arrpsz{int} (2, 9, 8, 4, 5, 3, 1, 7, 6, 0): arrpsz(int, 10) (* end of [val] *)
+    val xs = array0 (xs): array0 int
+
+This is a paragraph that contains `a link`_.
+
+.. _a link: http://example.com/
