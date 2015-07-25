@@ -8,5 +8,5 @@ Internal types are introduced in the file `pats_staexp2.sats`, and having a bett
 * `S2Eintinf` - infinite precision integer; commonly used for integer sorts in most compiled versions of atsopt (patsopt).
 * `S2Evar` - a (typically universally quantified) variable.
 * `S2Etop(knd=0; T)` means `T?`
-* `S2Etop (1; T)` means `T?!` `//Need to verify in ATS2`
+* `S2Etop(knd=1; T)` means `T?!` `//Need to verify in ATS2`
 * `S2EVar` - an (existentially quantified) unification variable introduced by the typechecker.
