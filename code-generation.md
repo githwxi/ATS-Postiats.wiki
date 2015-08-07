@@ -1,9 +1,9 @@
 While the usual way to interact with other languages is to interact through C interfaces in both ATS and the other language, in some cases it may be desirable to directly compile ATS to another language.
 
 Currently, this is possible for the following languages:
-* C (The default; several compilers are known to work, including GCC, LLVM/Clang, and TinyCC.)
+* C(patsopt)
 * Javascript(atscc2js)
-* Javascript(via Emscripten\[[1]\])
+* Javascript(patsopt via emscripten[[1]])
 * [Erlang](http://erlang.org)(atscc2erl)
 * [Python](https://github.com/githwxi/ATS-Postiats-contrib/tree/master/projects/MEDIUM/CATS-parsemit/Python)(atscc2py)
 * PHP(atscc2php)
