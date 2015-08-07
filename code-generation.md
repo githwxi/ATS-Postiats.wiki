@@ -2,11 +2,12 @@ While the usual way to interact with other languages is to interact through C in
 
 Currently, this is possible for the following languages:
 * C (The default; several compilers are known to work, including GCC, LLVM/Clang, and TinyCC.)
+* Javascript(atscc2js)
 * Javascript (Compilation is supported by the emscripten compiler which compiles C code to javascript [\[1\]][1].)
 * [Erlang](http://erlang.org)(atscc2erl)
-* [Python](https://github.com/githwxi/ATS-Postiats-contrib/tree/master/projects/MEDIUM/CATS-parsemit/Python)
-* PHP
-* Perl
+* [Python](https://github.com/githwxi/ATS-Postiats-contrib/tree/master/projects/MEDIUM/CATS-parsemit/Python)(atscc2py)
+* PHP(atscc2php)
+* Perl(atscc2pl)
 
 To make a code generator for language X, cd to `$PATSHOME/projects/MEDIUM/CATS-parsemit/X`, run `make` and copy atscc2X to `$PATSHOME/bin`.
 
