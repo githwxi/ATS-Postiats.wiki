@@ -8,8 +8,8 @@ Please note that compiling ATS2 in this style is recommended
 primarily for people who are interested in helping develop ATS2.
 
 ATS2 is implemented in ATS1.
-Currently, the required version of ATS1 (ATS/Anairiats) for bootstrapping ATS2 (ATS/Postiats) is 0.2.11.
-Assume that you have already installed ATS1-0.2.11.
+Currently, the required version of ATS1 (ATS/Anairiats) for bootstrapping ATS2 (ATS/Postiats) is 0.2.12.
+Assume that you have already installed ATS1-0.2.12.
 
 Checkout Postiats from [sources][2] by downloading the zip file or using the following command (assuming that `~/postiats` is a directory where the repository is to be put locally):
 
