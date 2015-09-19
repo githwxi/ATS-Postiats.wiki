@@ -9,7 +9,15 @@ Currently, this is possible for the following languages:
 * [Python](https://github.com/githwxi/ATS-Postiats-contrib/tree/master/projects/MEDIUM/CATS-parsemit/Python)(atscc2py)
 * Javascript(patsopt via emscripten\[[1]\])
 
-To make a code generator for language X, cd to `$PATSHOME/projects/MEDIUM/CATS-parsemit/X`, run `make` and copy atscc2X to `$PATSHOME/bin`.
+To make a code generator for language X, do following:
+
+```
+cd $PATSHOMERELOC/projects/MEDIUM/CATS-parsemit
+make
+cd $PATSHOMERELOC/projects/MEDIUM/CATS-atsccomp/CATS-atscc2X/
+make build
+cp atscc2X $PATSHOME/bin/
+```
 
 ### Introduction
 
