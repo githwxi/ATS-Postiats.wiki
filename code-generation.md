@@ -12,7 +12,7 @@ Currently, this is possible for the following languages:
 To make a code generator for language X, do following:
 
 ```
-cd $PATSHOMERELOC/projects/MEDIUM/CATS-parsemit
+cd $PATSHOMERELOC/projects/MEDIUM/CATS-parsemit/
 make
 cd $PATSHOMERELOC/projects/MEDIUM/CATS-atsccomp/CATS-atscc2X/
 make build
@@ -96,8 +96,10 @@ The directions for the Perl code generator (`atscc2pl`) are similar to the other
 #
 
 #Build atscc2pl
-cd $PATSHOMERELOC/CATS-parsemit/Perl
+cd $PATSHOMERELOC/projects/MEDIUM/CATS-parsemit/
 make
+cd $PATSHOMERELOC/projects/MEDIUM/CATS-atsccomp/CATS-atscc2pl/
+make build
 cp atscc2pl $PATSHOME/bin/
 
 #Build libraries for Perl
@@ -105,7 +107,6 @@ cd $PATSHOMERELOC/contrib/libatscc/libatscc2pl
 make
 make all_in_one
 export PERL5LIB=$PERL5LIB:$PATSHOMERELOC/contrib/libatscc/libatscc2pl
-
 ```
 
 ### Python
