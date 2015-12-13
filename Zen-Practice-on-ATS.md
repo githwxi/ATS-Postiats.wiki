@@ -1,6 +1,6 @@
 ## Kiwamu Okabe's practice
 
-In the real world, there is no intrinsic meaning. There is only values.
+In the real world, there is no intrinsic meaning. There are only values.
 Meaning is located in the mind of a human who watches those values.
 Therefore, it's nonsense to think that a type constructor creates values. The order is reversed.
 
