@@ -2,7 +2,7 @@
 
 In the real world there is no intrinsic meaning there are only values.
 Meaning is manifest in the mind of humans who observe those values.
-Therefore, it's nonsensical to think that a type constructor creates values - it is the other way around.
+Therefore, it's nonsensical to think that type constructors create values - it is the other way around.
 
 Suppose a human applies an imagined type to a value. What is the value? It can change at any time.
 However, the human wishes the value's meaning doesn't change, while the value is changed.
