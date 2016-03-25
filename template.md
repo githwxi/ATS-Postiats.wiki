@@ -48,7 +48,19 @@ staload _(*anon*) = "libats/DATS/linmap_list.dats"
 staload _(*anon*) = "libats/DATS/hashtbl_chain.dats"
 staload _(*anon*) = "libats/ML/DATS/hashtblref.dats"
 ```
-Also
+Also we need to provide implementation for the following two function 
+templates, which are declared in `hashtblref.sats`:
+```
+fun{
+key:t0p
+} hash_key (x: key):<> ulint
+//
+fun{
+key:t0p
+} equal_key_key (x1: key, x2: key):<> bool
+```
+Note that the instantiations of these two function templates for common types such as int or string
+have been provided in `hashtblref.dats`.
 
 
 [1]: https://groups.google.com/forum/#!topic/ats-lang-users/ptwztS9IHWg
