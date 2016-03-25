@@ -62,6 +62,29 @@ key:t0p
 Note that the instantiations of these two function templates for common types such as int or string
 have been provided in `hashtblref.dats`.
 
+## Functional Map based on AVL Tree
+Files to use
+```
+staload FM =
+"libats/SATS/funmap_avltree.sats"
+staload _(*FM*) =
+"libats/DATS/funmap_avltree.dats"
+```
+
+Function template to instantiate
+```
+fun{key:t0p}
+compare_key_key (x1: key, x2: key):<> int
+```
+Note that the instantiations of the function template for common types such as int
+have been provided in `funmap_avltree.dats`. The code is shown below.
+```
+implement
+{key}
+compare_key_key
+  (k1, k2) = gcompare_val_val<key> (k1, k2)
+// end of [compare_key_key]
+```
 
 [1]: https://groups.google.com/forum/#!topic/ats-lang-users/ptwztS9IHWg
 [2]: http://sourceforge.net/mailarchive/forum.php?thread_name=alpine.LRH.2.02.1302120729160.29395%40csa2.bu.edu&forum_name=ats-lang-users
