@@ -27,7 +27,17 @@ foo2<T>(mylst)
 
 preventing types other than precisely `T` to be a part of `mylst`.
 
-#Examples of using templates
+# Examples of using templates
+## Hashmap (mutable)
+ATS is shipped with library code for mutable hash map. `libats/ML/SATS/hashtblref.sats` contains
+declaration for related types and functions. The related template code resides in the following
+files:
+```
+libats/DATS/hashfun.dats
+libats/DATS/linmap_list.dats
+libats/DATS/hashtbl_chain.dats
+libats/ML/DATS/hashtblref.dats
+```
 
 
 [1]: https://groups.google.com/forum/#!topic/ats-lang-users/ptwztS9IHWg
