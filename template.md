@@ -39,7 +39,7 @@ libats/DATS/hashtbl_chain.dats
 libats/ML/DATS/hashtblref.dats
 ```
 
-To use the hash map in a `dats` file, we need to put the following into the `dats` file:
+To use the hash map in a `.dats` file, we need to put the following into the `.dats` file:
 ```
 staload HT = "libats/ML/SATS/hashtblref.sats"
 
@@ -48,8 +48,8 @@ staload _(*anon*) = "libats/DATS/linmap_list.dats"
 staload _(*anon*) = "libats/DATS/hashtbl_chain.dats"
 staload _(*anon*) = "libats/ML/DATS/hashtblref.dats"
 ```
-Also we need to provide implementation for the following two function 
-templates, which are declared in `hashtblref.sats`:
+Also we need to provide instantiations of the following two function 
+templates (in `hashtblref.sats`) for the type we are using:
 ```
 fun{
 key:t0p
