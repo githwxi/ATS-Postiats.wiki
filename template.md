@@ -38,8 +38,18 @@ libats/DATS/linmap_list.dats
 libats/DATS/hashtbl_chain.dats
 libats/ML/DATS/hashtblref.dats
 ```
-> ddd
-> ddd
+
+To use the hash map in a `dats` file, we need to put the following into the `dats` file:
+```
+staload HT = "libats/ML/SATS/hashtblref.sats"
+
+staload _(*anon*) = "libats/DATS/hashfun.dats"
+staload _(*anon*) = "libats/DATS/linmap_list.dats"
+staload _(*anon*) = "libats/DATS/hashtbl_chain.dats"
+staload _(*anon*) = "libats/ML/DATS/hashtblref.dats"
+```
+
+Also
 
 
 [1]: https://groups.google.com/forum/#!topic/ats-lang-users/ptwztS9IHWg
