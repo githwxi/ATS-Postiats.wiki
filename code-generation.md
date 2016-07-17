@@ -11,14 +11,14 @@ Currently, this is possible for the following languages:
 * Scheme(atscc2scm)
 * Javascript(patsopt via emscripten\[[1]\])
 
-To make a code generator for language X, do following:
+To make a code generator for language xyz, do following:
 
 ```
-cd $PATSHOMERELOC/projects/MEDIUM/CATS-parsemit/
+cd $PATSHOMERELOC/projects/MEDIUM/CATS-parsemit/.
 make
-cd $PATSHOMERELOC/projects/MEDIUM/CATS-atsccomp/CATS-atscc2X/
+cd $PATSHOMERELOC/projects/MEDIUM/CATS-atsccomp/CATS-atscc2xyz/.
 make build
-cp atscc2X $PATSHOME/bin/
+cp -f atscc2xyz $PATSHOME/bin/.
 ```
 
 ### Introduction
