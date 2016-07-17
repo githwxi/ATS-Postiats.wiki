@@ -6,9 +6,9 @@ Currently, this is possible for the following languages:
 * Perl(atscc2pl)
 * PHP(atscc2php)
 * [Python](https://www.python.org)(atscc2py3)
-* Scheme(atscc2scm)
-* Clojure(atscc2clj)
 * [Erlang](http://www.erlang.org)(atscc2erl)
+* Clojure(atscc2clj)
+* Scheme(atscc2scm)
 * Javascript(patsopt via emscripten\[[1]\])
 
 To make a code generator for language X, do following:
