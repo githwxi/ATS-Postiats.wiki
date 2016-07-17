@@ -7,7 +7,7 @@ Currently, this is possible for the following languages:
 * PHP(atscc2php)
 * Scheme(atscc2scm)
 * Clojure(atscc2clj)
-* [Erlang](http://erlang.org)(atscc2erl)
+* [Erlang](http://www.erlang.org)(atscc2erl)
 * [Python](https://www.python.org)(atscc2py3)
 * Javascript(patsopt via emscripten\[[1]\])
 
