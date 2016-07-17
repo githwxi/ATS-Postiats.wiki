@@ -5,8 +5,10 @@ Currently, this is possible for the following languages:
 * JS(atscc2js)
 * Perl(atscc2pl)
 * PHP(atscc2php)
+* Scheme(atscc2scm)
+* Clojure(atscc2clj)
 * [Erlang](http://erlang.org)(atscc2erl)
-* [Python](https://github.com/githwxi/ATS-Postiats-contrib/tree/master/projects/MEDIUM/CATS-parsemit/Python)(atscc2py)
+* [Python](https://www.python.org)(atscc2py3)
 * Javascript(patsopt via emscripten\[[1]\])
 
 To make a code generator for language X, do following:
