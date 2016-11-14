@@ -1,6 +1,6 @@
 Welcome to the wiki for ATS2.
 
-The most recent released version of ATS2 is ATS2-0.1.5.
+The most recent released version of ATS2 is ATS2-0.2.11.
 
 The programming language ATS is a statically typed language with a type system rooted in the framework Applied Type System. ATS unifies implementation with formal specification by accommodating a programmer-centric approach to program verification: How do we know a program being implemented correctly? We ask the programmer to demonstrate it with a proof.
 
