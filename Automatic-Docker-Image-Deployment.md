@@ -1,5 +1,3 @@
-# Continuous Integration
-
 Our project now supports automatic docker image deployment through continuous integration. This wiki page will give a brief description for all contributors and maintainers of the project. 
 
 ## The Big Picture
