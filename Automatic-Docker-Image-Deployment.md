@@ -26,9 +26,9 @@ to enter the image and mount the current directory on the host machine into `/tm
 
 ## Building Docker Image
 
-The image is built on top of a base image to save time. Otherwise, TravisCI may kill the process for running overtime. The base image is hosted at <https://github.com/steinwaywhw/docker-ats-base/>, and it is published as `steinwaywhw/ats-base` on [docker hub](https://hub.docker.com/r/steinwaywhw/ats-base/). The base image contains all library dependencies (`libgmp`, `libjson`, etc.) and target language runtimes (`erlang`, `python`, `nodejs`, etc.) and tools (`z3`). You can check the GitHub repo for details. 
+The image is built on top of a base image to save time. Otherwise, TravisCI may kill the process for running overtime. The base image is also hosted [on-line](https://github.com/steinwaywhw/docker-ats-base/), and it is published as `steinwaywhw/ats-base` on [docker hub](https://hub.docker.com/r/steinwaywhw/ats-base/). The base image contains all library dependencies (e.g., `libgmp`, `libjson`) and various target language runtimes (e.g., `Erlang`, `Python`, `nodejs`) and tools (e.g.,`Z3`). You can check the GitHub repo for details. 
 
-On top of this base image, the script (`build_docker.sh`, `Dockerfile`) builds the image during CI. One can take a look at these files (with self-explanatory names):
+On top of this base image, the script (`build_docker.sh`, `Dockerfile`) builds the image during CI. One can take a look at the following involved script files (with self-explanatory names):
 
 * `install_ats1.sh`, install ATS1
 * `install_osx.sh`, install dependencies when testing under `macosx`
@@ -41,12 +41,12 @@ On top of this base image, the script (`build_docker.sh`, `Dockerfile`) builds t
 
 In particular, the script `build_docker.sh` is in charge of building and pushing the image.
 
-One thing to note is that we are re-using the same set of scripts for both testings in TravisCI, and for building Docker images. Namely, if the TravisCI tests passes, the image should also successfully buils.
+One thing to note is that the same scripts are used for both TravisCI testing and for Docker image building. If the TravisCI testing passes, the Docker image building should also finish successfully.
 
-The login for docker hub is handled in `travis.yml` by calling `docker login`, with a username and a password. This info is encrypted as a `secure` item under the `env` section in `travis.yml`. To encrypt, please refer to <https://docs.travis-ci.com/user/environment-variables/#Encrypting-environment-variables>. Such encryption is repo _dependent_. Many failed builds are due to wrong encryption and login failure.
+The login for docker hub is handled in `travis.yml` by calling `docker login` with a username and a password. This info is encrypted as a `secure` item under the `env` section in `travis.yml`. To encrypt, please refer to <https://docs.travis-ci.com/user/environment-variables/#Encrypting-environment-variables>. Such encryption is repository-_dependent_. Many failed builds were due to wrong encryption (causing login failure).
 
-* If we are on the master branch, and we have a tag, we will tag the image as `steinwaywhw/ats:some_version` and `steinwaywhw/ats:latest` since this is a formal release.
-* If we are on the master branch, but this commit does not contain a tag, we will tag the image as `steinwaywhw/ats:github` since this is not a release version, but just a new commit in the GitHub repo.
-* If we are not on the master branch, we will tag the image as `steinwaywhw/ats:some_branch`.
+* If we are on the master branch, and we have a tag, we tag the image as `steinwaywhw/ats:some_version` and `steinwaywhw/ats:latest` since this is a formal release.
+* If we are on the master branch, but this commit does not contain a tag, we tag the image as `steinwaywhw/ats:github` since this is not a release version, but just a new commit in the GitHub repo.
+* If we are not on the master branch, we tag the image as `steinwaywhw/ats:some_branch`.
 
-After building the image, `docker push` will be called to push the image to Docker hub. 
+After the Docker image builds, `docker push` is called to push the image to the Docker hub. 
