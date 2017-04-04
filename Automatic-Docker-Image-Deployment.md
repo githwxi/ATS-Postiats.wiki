@@ -4,7 +4,7 @@ Automatic docker image deployment is supported through continuous integration (C
 
 Development of ATS2 primarily happens in [ATS-Postiats](https://github.com/githwxi/ATS-Postiats/), but the released docker image is built from [ATS-Postiats-release](https://github.com/ats-lang/ATS-Postiats-release/), which is a repository created for releasing ATS2.
 
-In ATS-Postiats-release, the scripts for CI are stored inside the `my-travis-ci` folder (accessible from [on-line](https://github.com/ats-lang/ATS-Postiats-release/tree/master/my-travis-ci)). The CI script in [travis.yml](https://github.com/ats-lang/ATS-Postiats-release/my-travis-ci/travis.yml) can be triggered to start a build process including the following phases:
+In ATS-Postiats-release, the scripts for CI are stored inside the `my-travis-ci` folder (accessible from [on-line](https://github.com/ats-lang/ATS-Postiats-release/tree/master/my-travis-ci)). The CI script in [travis.yml](https://github.com/ats-lang/ATS-Postiats-release/tree/master/my-travis-ci/travis.yml) can be triggered to start a build process including the following phases:
 
 1. Prepare: install dependencies, install ATS1
 2. Testing: compile ATS2, run regression test
