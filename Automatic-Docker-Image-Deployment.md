@@ -4,13 +4,13 @@ Automatic docker image deployment is supported through continuous integration (C
 
 Development of ATS2 primarily happens in [ATS-Postiats](https://github.com/githwxi/ATS-Postiats/), but the released docker image is built from [ATS-Postiats-release](https://github.com/ats-lang/ATS-Postiats-release/), which is a repository created for releasing ATS2.
 
-In ATS-Postiats-release, the scripts for CI are stored inside the `my-travis-ci` folder, accessible from [this link](https://github.com/ats-lang/ATS-Postiats-release/tree/master/my-travis-ci). The CI script in [travis.yml](https://github.com/ats-lang/ATS-Postiats-release/.travis.yml) can be triggered to start a build process including the following phases:
+In ATS-Postiats-release, the scripts for CI are stored inside the `my-travis-ci` folder (accessible from [on-line](https://github.com/ats-lang/ATS-Postiats-release/tree/master/my-travis-ci)). The CI script in [travis.yml](https://github.com/ats-lang/ATS-Postiats-release/.travis.yml) can be triggered to start a build process including the following phases:
 
 1. Prepare: install dependencies, install ATS1
 2. Testing: compile ATS2, run regression test
 3. Post-Testing: build docker image and push to docker hub, build ATS2 books and tutorials
 
-The triggering happens on every commit or pull request, and it can be tracked at <https://travis-ci.org/ats-lang/ATS-Postiats-release>. While the build process runs in four combinations of OS (`linux`, `macosx`) and compilers (`gcc`, `clang`), the docker image is only built in the `linux/gcc` combination.
+The triggering happens on every commit or pull request, and it can be tracked [on-line](https://travis-ci.org/ats-lang/ATS-Postiats-release). While the build process runs in four combinations of OS (`linux`, `macosx`) and compilers (`gcc`, `clang`), the docker image is only built in the `linux/gcc` combination.
 
 ## Docker Image
 
@@ -26,9 +26,9 @@ to enter the image and mount the current directory on the host machine into `/tm
 
 ## Building Docker Image
 
-The image is built on top of a base image to save time. Otherwise, TravisCI may kill the process for running overtime. The base image is hosted at <https://github.com/steinwaywhw/docker-ats-base/>, and is published as `steinwaywhw/ats-base` on [docker hub](https://hub.docker.com/r/steinwaywhw/ats-base/). The base image contains all library dependencies (`libgmp`, `libjson`, etc.) and target language runtimes (`erlang`, `python`, `nodejs`, etc.) and tools (`z3`). You can check the GitHub repo for details. 
+The image is built on top of a base image to save time. Otherwise, TravisCI may kill the process for running overtime. The base image is hosted at <https://github.com/steinwaywhw/docker-ats-base/>, and it is published as `steinwaywhw/ats-base` on [docker hub](https://hub.docker.com/r/steinwaywhw/ats-base/). The base image contains all library dependencies (`libgmp`, `libjson`, etc.) and target language runtimes (`erlang`, `python`, `nodejs`, etc.) and tools (`z3`). You can check the GitHub repo for details. 
 
-On top of this base image, our scripts (`build_docker.sh`, `Dockerfile`) actually builds the image from the source during continuous integration. One can take a look at these files (with self-explanatory names):
+On top of this base image, the script (`build_docker.sh`, `Dockerfile`) builds the image during CI. One can take a look at these files (with self-explanatory names):
 
 * `install_ats1.sh`, install ATS1
 * `install_osx.sh`, install dependencies when testing under `macosx`
