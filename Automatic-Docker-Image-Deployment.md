@@ -14,11 +14,11 @@ The triggering happens on every commit or pull request, and it can be tracked [o
 
 ## Docker Image
 
-The docker image is hosted at <https://hub.docker.com/r/steinwaywhw/ats/tags/>, where `steinwaywhw/ats:github` is the latest dev image. You can do 
+The docker image is hosted at [on-line](https://hub.docker.com/r/steinwaywhw/ats/tags/), where `steinwaywhw/ats:github` is the latest dev image. You can use the following command-line:
 
     docker pull steinwaywhw/ats:github
 
-to get this image. You can use, for example,
+to get this image. You can use, for example, the following command-line:
  
     docker run --volume=$(PWD):/tmp --rm -it steinwaywhw/ats:github bash
 
