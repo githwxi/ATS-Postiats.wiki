@@ -30,7 +30,7 @@ to enter the image and mount the current directory on the host machine into `/tm
 
 The image is built on top of a base image to save time. Otherwise, TravisCI will kill the process for running overtime. The base image is hosted at <https://github.com/steinwaywhw/docker-ats-base/>, and is published as `steinwaywhw/ats-base` on [docker hub](https://hub.docker.com/r/steinwaywhw/ats-base/). The base image contains all library dependencies (`libgmp`, `libjson`, etc.) and target language runtimes (`erlang`, `python`, `nodejs`, etc.) and tools (`z3`). You can check the git repo for details. 
 
-On top of this base image, our scripts (`build_docker.sh`, `Dockerfile`) will actually build the image from source during continuous integration. One can take a look at these files, whose names are self-explainary. One thing to note is that, we are re-using the same set of scripts for both testing in TravisCI, and for building docker images. Namely, if the TravisCI tests passed, the image should also be successfully built. These files are, 
+On top of this base image, our scripts (`build_docker.sh`, `Dockerfile`) will actually build the image from the source during continuous integration. One can take a look at these files, whose names are self-explanatory. One thing to note is that we are re-using the same set of scripts for both testings in TravisCI, and for building Docker images. Namely, if the TravisCI tests passed, the image should also be successfully built. These files are, 
 
 * `install_ats1.sh`, install ATS1
 * `install_osx.sh`, install dependencies when testing under `macosx`
@@ -39,13 +39,12 @@ On top of this base image, our scripts (`build_docker.sh`, `Dockerfile`) will ac
 * `install_utilities.sh`, compile and install some ATS2 tools
 * `test_regress.sh`, run regression tests
 * `build_docker.sh`, build and push the image
-* `Dockerfile`, the spec for building docker image
+* `Dockerfile`, the spec for building Docker image
 
-The `build_docker.sh` is in charge of building and pushing the image. The login for docker hub is handled in `travis.yml` by calling `docker login`, with a username and a password. These info is encrypted as a `secure` item under the `env` section in `travis.yml`. To encrypt, please refer to <https://docs.travis-ci.com/user/environment-variables/#Encrypting-environment-variables>. 
+The `build_docker.sh` is in charge of building and pushing the image. The login for docker hub is handled in `travis.yml` by calling `docker login`, with a username and a password. This info is encrypted as a `secure` item under the `env` section in `travis.yml`. To encrypt, please refer to <https://docs.travis-ci.com/user/environment-variables/#Encrypting-environment-variables>. Such encryption is repo _dependent_. Many failed builds are related to wrong encryption and login failure caused by that.
 
-* If we are on master branch, and we have a tag, we will tag the image as `steinwaywhw/ats:some_version` and `steinwaywhw/ats:latest` since this is a formal release.
-* If we are on master branch, but this commit does not contain a tag, we will tag the image as `steinwaywhw/ats:git` since this is not a release version, but just a new commit in the git repo. 
-* If we are not on master branch, we will tag the image as `steinwaywhw/ats:some_branch`.
+* If we are on the master branch, and we have a tag, we will tag the image as `steinwaywhw/ats:some_version` and `steinwaywhw/ats:latest` since this is a formal release.
+* If we are on the master branch, but this commit does not contain a tag, we will tag the image as `steinwaywhw/ats:git` since this is not a release version, but just a new commit in the git repo. 
+* If we are not on the master branch, we will tag the image as `steinwaywhw/ats:some_branch`.
 
-After building the image, `docker push` will be called to push the image to docker hub. 
-
+After building the image, `docker push` will be called to push the image to Docker hub. 
