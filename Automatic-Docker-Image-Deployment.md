@@ -43,7 +43,11 @@ In particular, the script `build_docker.sh` is in charge of building and pushing
 
 One thing to note is that the same scripts are used for both TravisCI testing and for Docker image building. If the TravisCI testing passes, the Docker image building should also finish successfully.
 
-The login for docker hub is handled in `travis.yml` by calling `docker login` with a username and a password. This info is encrypted as a `secure` item under the `env` section in `travis.yml`. To encrypt, please refer to <https://docs.travis-ci.com/user/environment-variables/#Encrypting-environment-variables>. Such encryption is repository-_dependent_. Many failed builds were due to wrong encryption (causing login failure).
+The login for docker hub is handled in `travis.yml` by calling `docker login` with a username and a password. This info is encrypted as a `secure` item under the `env` section in `travis.yml`. To encrypt, please refer to the following on-line documentation:
+
+<https://docs.travis-ci.com/user/environment-variables/#Encrypting-environment-variables>
+
+Note such encryption is repository-_dependent_. Many failed builds in the past were due to wrong encryption (causing login failure).
 
 * If we are on the master branch, and we have a tag, we tag the image as `steinwaywhw/ats:some_version` and `steinwaywhw/ats:latest` since this is a formal release.
 * If we are on the master branch, but this commit does not contain a tag, we tag the image as `steinwaywhw/ats:github` since this is not a release version, but just a new commit in the GitHub repo.
