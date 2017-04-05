@@ -1,6 +1,9 @@
 Several editors support ATS(2).
 
 ## Emacs
+
+Some modes for editing ATS(2) code with Emacs are given as follows:
+
 * ATS2-mode supports syntax highlighting of ATS and embedded C code. For download, see the [official repository](https://github.com/mrd/ats2-mode) or possible forks ([1](https://github.com/githwxi/ATS-Postiats-contrib/blob/master/contrib/libats-/bbarker/emacs/ats2-mode.el), [2](../tree/master/utils/emacs/ats2-mode.el)).
 * ATS2-flymake depends on ATS2-mode. It is available [with ATS2/Postiats](../tree/master/utils/emacs/ats2-flymake.el). It can highlight the location of the source of a type-error pretty well but it may have some room for improvement. Currently, one can use ` C-x `` (that is backquote) to locate the source
 of a type-error. Basically, you can do the following (with ats2-mode for emacs being turned on):
