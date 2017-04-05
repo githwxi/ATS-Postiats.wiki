@@ -19,7 +19,7 @@ This wiki contains the following pages.
 - Information on specific [[keywords|keywords]] and terminology in ATS: [[char|char]], [[dataviewtype|dataviewtype]], [[overload|overload]], [[sort|sort]], [[type|type]].
 - Wiki [[TODO|TODO]]: A list of wiki pages that need the most help.
 - [[Docker image generation and deployment|Docker Image Generation and Deployment]]
-- Other [[languages|languages]].
+- [[Other languages|Other languages]].
 
 For the first version of ATS, there is a largely unmaintained [wiki][5].
 
