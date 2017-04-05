@@ -17,8 +17,7 @@ There is existing code for a vim mode, but most of the ATS users seem to use ema
 ## SublimeText
 This is just a syntax highlight file, not a full mode. You can install it at the [Package Control](https://sublime.wbond.net/packages/ATS%20Syntax%20Highlight). 
 
-
-##IntelliJ
+## IntelliJ
 
 IntelliJ support is currently in development (see [IntelliJATS](https://github.com/bbarker/IntelliJATS)); at the moment, it includes syntax highlighting support and the ability to build by using a [gradle build script](https://gist.github.com/bbarker/c73ecf257bca966c1efd) file that wraps existing Makefiles.
 
