@@ -1,4 +1,4 @@
-Automatic docker image deployment is supported through continuous integration (CI).
+Docker image generation and deployment is supported through continuous integration (CI).
 
 ## Overview
 
