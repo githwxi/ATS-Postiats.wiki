@@ -151,7 +151,7 @@ fun do_either(x : int)
 implement main0() = ignoret(do_either(~1))
 ``` 
 
-##Template-related errors##
+## Template-related errors ##
 
 
 - The template is expected to be fully applied but it is not.
