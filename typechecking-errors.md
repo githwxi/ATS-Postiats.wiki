@@ -4,7 +4,7 @@ For this reason, it is important first to get comfortable with the typechecking 
 
 For instance, the following line of code
 
-```ocaml
+```ats
 val () = assertloc (sum = showtype(1+2+3+4+5.0))
 ```
 
@@ -29,7 +29,7 @@ Another immensely helpful tool is the `$showtype` directive, which prints the ty
 of *any* expression in his or her code. If not, then one may get lost even
 if type-error messages are prettified.**  For example, in the following simple example:
 
-```ocaml
+```ats
 val x = 7
 val _ = $showtype x
 
@@ -54,12 +54,12 @@ type of !y: S2Eapp(S2Ecst(g0int_t0ype); S2Ecst(int_kind))
 
 So we can see that the assumption proved incorrect. Let's try again with a new value, `z`:
 
-```ocaml
+```ats
 val z = ref<int(7)> 7
 val _ = $showtype !z
 ````
 
-````
+```
 type of !z: S2Eapp(S2Ecst(g1int_int_t0ype); S2Ecst(int_kind), S2Eintinf(7))
 ```
 
@@ -78,7 +78,7 @@ Should generate `unsolved constraint: C3NSTRprop` messages.
 
 In some rare cases, it may be necessary to supply a static value (if a singleton type will do) to the typechecker, as the constraint solver may not be able to infer the constraints. For instance, here is an example below where the typechecker can't solve for an integer `x` such that `2x = 2` ([Fourier-Motzkin elimination](https://en.wikipedia.org/wiki/Fourier%E2%80%93Motzkin_elimination) is for linear inequalities, so this integer equality proves to be more difficult and is currently unsupported by the solver). We can get around this by suggesting that a valid value for static `x` in the `DubInt` type below, when `2x = 2`, is `1`, and we supply `1` explicitly:
 
-```ocaml
+```ats
 typedef Int = [x:int] int(x)
 typedef IntGT0 = [x:nat] int(x)
 typedef DubInt = [x:int] int(2*x)
@@ -114,7 +114,7 @@ val () = dubx(#[ 1 | x2])
 
 Another case may happen when we aren't able to supply the type implicitly since no constraints on the type are generated. In such a case, supplying a static value will work:
 
-```ocaml
+```ats
 datatype
 either_t0ype_bool_type
 (
