@@ -8,7 +8,7 @@ This page lists built-in operators for ATS.
   - `=/=>>` - combines the features of `=/=>` and `=>>`.
   - `#[ ... ]` - Allows static variables present in a function return type to be used in the statics of the function's arguments. For example, if we want `b` from the return type to be in the scope of the statics in the arguments, (that is, `b` in `opt (a,b)`):
 
-```ocaml
+```ats
 fun{a:t@ype}
 linset_choose (xs: !set a, x0: &a? >> opt (a, b)) : #[b:bool] bool (b)
 ```
