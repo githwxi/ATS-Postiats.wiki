@@ -6,7 +6,7 @@ In ATS, we can use something like :code:`'(1, 2)` and :code:`@{x=1, y=2}` to cre
 Code example for List0 int and list0 int
 ===============================================
 
-.. code-block:: text
+.. code-block:: ats
   
   // ($list {int} (0, 2, 3)) constructs a list of type List0 int.
   val xs = ($list {int} (0, 2, 3)): List0 int
@@ -18,7 +18,7 @@ Code example for List0 int and list0 int
 Code example for arrpsz (int, 10) and array0 int
 ===============================================
 
-.. code-block:: text
+.. code-block:: ats
 
   val xs = $arrpsz{int} (
            2, 9, 8, 4, 5, 3, 1, 7, 6, 0): arrpsz(int, 10) (* end of [val] *)
