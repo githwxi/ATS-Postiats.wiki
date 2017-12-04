@@ -141,3 +141,26 @@ Near to everything with ATS, ends to rely on this library. There's an on‑line 
 ### How to quickly build SOMETHING using ATS source code?
 
 Sometimes, [Travis-CI setting file](https://github.com/githwxi/ATS-Postiats/blob/master/.travis.yml) is useful when you want a remote, standardized, build environment. Just edit the code, push the code (if you didn't edit directly on git), and let Travis do the build. Please see the [Travis-CI website](http://docs.travis-ci.com/), if you aren't familiar with Travis-CI.
+
+### What does `mac#', 'ext#', etc mean in FFI definitions?
+
+Example definitions might be:
+
+    extern fun fact (n: int): int = "mac#fact"
+    extern fun fact2 (n: int): int = "ext#fact2"
+    extern fun fact3 (n: int): int = "sta#fact3"
+    extern fun fact4 (n: int): int = "mac#"
+
+From [Interaction with C](http://ats-lang.sourceforge.net/DOCUMENT/INT2PROGINATS/HTML/c2016.html):
+
+* `mac#` indicates that the function is treated like a macro in C. The `fact` function above can be called without its prototype being declared first. The ATS compiler will not generate the C prototype for the function in the generated C code. It is expected that `fact` is usually implemented in C and probably has a prototype from an included header already.
+* `ext#` indicates that `fact2` is a global C function and must have a prototype declared. The ATS compiler will generate this prototype in the C code. This is useful if the `fact` function is implemented in ATS via inline C.
+* `sta#` indicates that `fact3` is a static C function. ATS will generate a prototype in the C code for a static C function.
+* If a name follows the `#` then this name will be used in the C code for the function. If no name after `#` exists then the name of the ATS function is used as the C name.
+
+If a `%` follows the `#` (ie. `mac#%`) then the name used in the C code for the function is the ATS name prefixed by the expansion of the macro `ATS_EXTERN_PREFIX`. For example:
+
+    // The external C name generated for the function is `myprefix_fact5`.
+    #define ATS_EXTERN_PREFIX myprefix_
+    extern fun fact5 (n: int): int = "mac#%"
+
