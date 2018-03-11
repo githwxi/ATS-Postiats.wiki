@@ -1,6 +1,6 @@
 Welcome to the wiki for ATS2.
 
-The most recent released version of ATS2 is ATS2-0.3.5.
+The most recent released version of ATS2 is ATS2-0.3.9.
 
 The programming language ATS is a statically typed language with a type system rooted in the framework Applied Type System. ATS unifies implementation with formal specification by accommodating a programmer-centric approach to program verification: How do we know a program being implemented correctly? We ask the programmer to demonstrate it with a proof.
 
@@ -22,6 +22,9 @@ This wiki contains the following pages.
 - Wiki [[TODO|TODO]]: A list of wiki pages that need the most help.
 - [[Docker image generation and deployment|Docker Image Generation and Deployment]]
 - [[Other languages|Other languages]].
+
+Also of interest:
+ - [ATS repositories on GitHub](https://github.com/search?utf8=%E2%9C%93&q=language%3AATS&type=Repositories&ref=advsearch&l=ATS&l=)
 
 For the first version of ATS, there is a largely unmaintained [wiki][5].
 
