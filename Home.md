@@ -24,6 +24,7 @@ This wiki contains the following pages.
 - [[Other languages|Other languages]].
 
 Also of interest:
+ - [ATS questions on StackOverflow](https://stackoverflow.com/questions/tagged/ats?sort=newest) and how to [subscribe](https://www.google.com/url?q=https%3A%2F%2Fmeta.stackexchange.com%2Fquestions%2F121206%2Fhow-do-i-follow-a-tag&sa=D&sntz=1&usg=AFQjCNFv3Dakam3Lw3XKiApiTDNLDl-vLA)
  - [ATS repositories on GitHub](https://github.com/search?utf8=%E2%9C%93&q=language%3AATS&type=Repositories&ref=advsearch&l=ATS&l=)
 
 For the first version of ATS, there is a largely unmaintained [wiki][5].
