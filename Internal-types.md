@@ -10,3 +10,5 @@ Internal types are introduced in the file `pats_staexp2.sats`, and having a bett
 * `S2Etop(knd=0; T)` means `T?`
 * `S2Etop(knd=1; T)` means `T?!` `//Need to verify in ATS2`
 * `S2EVar` - an (existentially quantified) unification variable introduced by the typechecker.
+* `S2RTBASpre(s)` - predicative sort s.
+* `S2RTBASimp(1; s)` - impredicative sort s.
