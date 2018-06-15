@@ -18,7 +18,7 @@ The first implementation written in ATS itself, consisting of nearly 100,000 lin
 
 Bootstrapping via gcc  In order to bootstrap ATS/Anairiats, one needs to first check out the following svn directory and name it as some local directory, say, "FOO":
 
-`svn co https://ats-lang.svn.sourceforge.net/svnroot/ats-lang/trunk FOO`
+`svn co svn://svn.code.sf.net/p/ats-lang/code/trunk FOO`
 Note that this checkout puts the C code needed for bootstrapping in a directory of the name `FOO/bootstrap0`.
 Please go into the directory "FOO" and then execute 'make all'.
 
