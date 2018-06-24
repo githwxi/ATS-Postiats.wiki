@@ -16,6 +16,8 @@ These are sorts that can be viewed as counterparts of types in C. Combined with 
 
 **tkind** is like 'type'; it is algebraic (that is, not involving quantifiers). The plan is to use tkind to support a more flexible/powerful way of [[template|templates]] instantiation.
 
+**types** is the sort of variadic arguments. See [variadic.dats](https://github.com/githwxi/ATS-Postiats/blob/master/doc/EXAMPLE/TESTATS/variadic.dats)
+
 ## See also
 
 [[Types|type]]
