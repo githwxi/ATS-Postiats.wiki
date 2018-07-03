@@ -12,3 +12,4 @@ Internal types are introduced in the file `pats_staexp2.sats`, and having a bett
 * `S2EVar` - an (existentially quantified) unification variable introduced by the typechecker.
 * `S2RTBASpre(s)` - predicative sort s.
 * `S2RTBASimp(1; s)` - impredicative sort s.
+* `S2RTfun` - refers to a functional sort.
