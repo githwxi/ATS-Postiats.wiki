@@ -84,7 +84,7 @@ struct {
 } int_and_string ;
 
 ```
-This can be done with [[datatypes|datatype]]; see the section *Exporting Types in ATS for Use in C* in the [[ATS book|http://www.ats-lang.org/DOCUMENT/INT2PROGINATS/HTML/book1.html]] for details.  The above mechanism can also work with [[viewtypes|viewtype]] (using `vtypedef`), but this is a more advanced topic covered in related sections of the ATS Book. 
+This can be done with [[datatypes|datatype]]; see the section *Exporting Types in ATS for Use in C* in the [[ATS book|http://ats-lang.sourceforge.net/DOCUMENT/INT2PROGINATS/HTML/INT2PROGINATS-BOOK-onechunk.html#Cinteraction]] for details.  The above mechanism can also work with [[viewtypes|viewtype]] (using `vtypedef`), but this is a more advanced topic covered in related sections of the ATS Book. 
 
 
 * Access a C value in ATS; use `$extval(ATS-type, "C-variable")`, e.g.:
