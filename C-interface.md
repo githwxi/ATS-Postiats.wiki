@@ -2,7 +2,7 @@ Because ATS and C have the same underlying semantics (i.e. machine data and code
 
 
 ## C interface cheat sheet
-Note that thorough documentation is available for most of these in the [[ATS book|http://www.ats-lang.org/DOCUMENT/INT2PROGINATS/HTML/book1.html]], in the section *Interaction with C*.
+Note that thorough documentation is available for most of these in the [[ATS book|http://ats-lang.sourceforge.net/DOCUMENT/INT2PROGINATS/HTML/INT2PROGINATS-BOOK-onechunk.html#Cinteraction]], in the section *Interaction with C*.
 
 * Make an ATS function available in C (can be implemented in ATS or C):
 ```ocaml
