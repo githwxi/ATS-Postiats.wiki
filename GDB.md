@@ -47,6 +47,17 @@ input:  219, 656, 828, 348, 70, 506, 923, 578, 736, 315
 Breakpoint 1, split_3__3__1 (arg0=0x55555555c260, arg1=10, arg2=0x555555555f92 <__patsfun_70>, arg3=5, arg4=0x0)
     at /home/kiwamu/src/ATS-Postiats/doc/BOOK/INT2PROGINATS/CODE/CHAP_POLYMORPH/mergesort.dats:114
 114       val xsf = list0_reverse<a> (xsf) // make sorting stable!
+(gdb) l
+109       val-cons0 (x, xs) = xs
+110     in
+111       split (xs, n, lte, i-1, cons0{a}(x, xsf))
+112     end // end of [then]
+113     else let
+114       val xsf = list0_reverse<a> (xsf) // make sorting stable!
+115       val xsf = msort (xsf, n/2, lte) and xs = msort (xs, n-n/2, lte)
+116     in
+117       merge<a> (xsf, xs, lte)
+118     end // end of [else]
 (gdb) bt
 #0  split_3__3__1 (arg0=0x55555555c260, arg1=10, arg2=0x555555555f92 <__patsfun_70>, arg3=5, arg4=0x0)
     at /home/kiwamu/src/ATS-Postiats/doc/BOOK/INT2PROGINATS/CODE/CHAP_POLYMORPH/mergesort.dats:114
