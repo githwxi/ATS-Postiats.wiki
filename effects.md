@@ -3,7 +3,7 @@ Functions can have various effects that may be tracked by the typechecker [\[1\]
 * `!exn` - the function possibly raises exceptions
 * `!ntm` - the function possibly is non-terminating
 * `!ref` - the function possibly updates shared memory, i.e. can read from or write to a location that one knows exists but does not own
-* `0` - the function is pure (has no effects)
+* `0` - the function is pure (i.e. has no effects; this differs somewhat from normal notions of purity in other languages, as one would have to e.g. prove a function terminates)
 * `1` - the function can have all effects
 * `fun` - the function is an ordinary, non-closure, function
 * `clo` - the function is a stack allocated closure
