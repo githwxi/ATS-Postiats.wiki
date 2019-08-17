@@ -1,4 +1,4 @@
-* [ATS Resources](http://www.ats-lang.org/RESOURCE/).  Not strictly libraries, but useful for many projects.
+* [ATS Resources](http://www.ats-lang.org/Resources.html).  Not strictly libraries, but useful for many projects.
 
 
 + [ATSfloat](http://scg.ece.ucsb.edu/ats.html).  ATSfloat is a layer written on top of the ATS CBLAS and LAPACK interfaces. The primary function of ATSfloat is to provide convenient and uniform ATS style access to BLAS and LAPACK routines. However, I also intend to interface to other numerical libraries that I need. For example, currently ATSfloat already has a partial interface to libsndfile. Furthermore, ATSfloat will also contain the codes for the fast algorithms that we are developing for HSS and FMM matrices, and also implementations of GMSN methods for approximation, solution of differential equations and signal and image processing problems.
