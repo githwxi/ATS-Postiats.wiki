@@ -8,6 +8,9 @@
 * `addr@` - unary operator that takes a variable (see `var` below) and returns a pointer; the view at this
 address can be obtained using `view@` (see below).
 * `assertloc` - a dynamic assertion (boolean), which prints out its location whenever it evaluates to false; see [migrating a c project to ats on ats.lang.users](https://groups.google.com/forum/#!topic/ats-lang-users/gc-7RtVPCJo).
+* `case` - used with `of` to pattern-match on a value. The first clause that matches the value is used. If there is no match, then case evaluation aborts. Pattern matching can bind a value to a name much like `val`. In fact, `val` can be seen as a special case of `case` where there is only one clause that always matches. Compiling a non-exhaustive `case` emits a warning.
+* `case-` - is the same as `case`, except it suppresses a potential warning message that would otherwise be emitted when it is a non-exhaustive pattern match.
+* `case+` - is the same as `case`, except it emits an error message instead of a warning message when it is a non-exhaustive pattern match.
 * `castfn` - a function (`fn`) that changes the type, both dynamically and statically, of its argument. The converted value is returned. When only a static `castfn` is needed, one can use the `cast` and related functions in `unsafe.sats` to save time (a common use is converting a pointer from C to some other viewtype).
 * `dataprop` - introduce a named algebraic proposition definition [2]; see [[type]].
 * `datatype` - introduce a named algebraic type definition [2]; see [[type]].
