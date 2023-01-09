@@ -39,13 +39,13 @@ staload JNI = "{$JNI}/SATS/jni.sats"
 IF JNI is an environment variable, equal to say `$PATSHOMERELOC/contrib/JNI`, the path used by [[staload]] could be set as follows:
 
 ```
-patscc -DATS JNI_targetloc=\"${JNI}\" ...
+patscc -DATS JNI_targetloc='\"'${JNI}'\"' ...
 ```
 
 In Cygwin, some extra delimiters are needed:
 
 ```
-patscc -DATS JNI_targetloc=\\\"${JNI}\\\" ...
+patscc -DATS JNI_targetloc='\\\"'${JNI}'\\\"' ...
 ```
 
 
